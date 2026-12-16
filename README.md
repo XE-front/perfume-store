@@ -4,7 +4,7 @@ An editorial-style perfume shop, built as a front-end portfolio project. The bra
 
 ![Home page](docs/screenshots/home.png)
 
-**Live demo:** _add your deployed link here_
+**Live demo:** https://perfume-store-lovat.vercel.app/
 
 ## Contents
 
